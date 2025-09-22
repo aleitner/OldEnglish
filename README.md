@@ -194,7 +194,7 @@ Runes, 1989 by Elliot
 
 [Luke](https://archive.org/details/gospelaccording00skeagoog)
 
-[John](https://play.google.com/store/books/details?id=L7bnAAAAMAAJ&rdid=book-L7bnAAAAMAAJ&rdot=1let) (alternate link desired)
+[John](https://archive.org/details/euangeliumsecun00harrgoog)
 
 ### Other Bible Texts
 
